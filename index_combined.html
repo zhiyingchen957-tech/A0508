@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-TW">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ELARA | 時尚服飾電商</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#000000",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "surface": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "outline": "#7e7576",
+                        "outline-variant": "#cfc4c5",
+                        "secondary": "#5d5f5f",
+                        "on-surface-variant": "#4c4546",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "section-padding": "120px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Playfair Display"],
+                        "body": ["Montserrat"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+        .page { display: none; }
+        .page.active { display: block; }
+        body { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+
+    <!-- Shared Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant flex justify-between items-center px-margin-mobile h-16">
+        <div class="flex items-center gap-4">
+            <button class="hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">menu</span></button>
+            <button class="hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">search</span></button>
+        </div>
+        <h1 onclick="navigateTo('home')" class="font-headline text-3xl tracking-tighter text-primary cursor-pointer">ELARA</h1>
+        <div class="flex items-center gap-4">
+            <button class="hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">person</span></button>
+            <button class="hover:opacity-60 transition-opacity"><span class="material-symbols-outlined">shopping_bag</span></button>
+        </div>
+    </nav>
+
+    <!-- Content Area -->
+    <main class="pt-16">
+        
+        <!-- HOME PAGE -->
+        <div id="home" class="page active">
+            <!-- Hero -->
+            <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+                <div class="absolute inset-0 z-0">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk0WZFCBtiYhgo9JslnIRPZ_-QUaQZEiJwkyT3LfF7SzMcIO3Pn4ucqwsL9yf7qIZSE1nBf5XvBpzDI9aVeVCz1Ef8gPiUrG2P6bbCscTktFapge2oCwem7wJ8hPAbwPezKS3xhMgJMS2zSnzF9ZlNQuQMhrbMeS5tGoQYjSamh4laUD2t4p7iZ4G4G7wolPFxQx9WXKAtwL9CmA27l7qP7uqLnaZ3RUtC69z7LqtzSi0fmwtdE6ggSxVa1Vu4DipIv2Ub4Yzc98lT"/>
+                    <div class="absolute inset-0 bg-black/10"></div>
+                </div>
+                <div class="relative z-10 text-center px-margin-mobile text-white">
+                    <h2 class="font-headline text-5xl md:text-7xl mb-8">探索永恆經典</h2>
+                    <button onclick="navigateTo('list')" class="bg-white text-black px-12 py-4 text-xs uppercase tracking-widest hover:bg-black hover:text-white transition-all">立即選購</button>
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section class="py-section-padding px-margin-mobile max-w-screen-xl mx-auto">
+                <div class="flex flex-col items-center mb-16"><h3 class="font-headline text-4xl mb-4">熱門分類</h3><div class="h-px w-12 bg-primary"></div></div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <div class="group cursor-pointer" onclick="navigateTo('list')">
+                        <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCyUnUvZ98VEwJWAhlLlU6f9G-mQ3Sn9OLAJ4bukmz0y2Tjlnw3tuU2BG5dkPqm4l5VZ9tGLw1-9j_R6uqGBLxrUNjrfJrtrpwjVCMG0sHrOpC3Ct1srAr6AFD-9evFszkR0kKSyRFgMbmF_0sK_ecSVkV9r3Jr2sYaeKqdhlCGOZj54VlP_bsRYoihD-UBexitzDpOWWgmFldZgTLiXdhwTn-xmj7stxMAdpWbQpHGjBG08Z8OF_WGO4FUbsHqCoxa7m-mRH4W3uG"/></div>
+                        <p class="text-xs tracking-widest text-center uppercase">女裝</p>
+                    </div>
+                    <div class="group cursor-pointer" onclick="navigateTo('list')">
+                        <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd6lpVO29y_4F4AG7CIB5Y0i3IQL-bGaglHgQUFKC60hjq9i2ljIaclOpO0m-fFbWB7JBEvikw3tBUuesjHfWwBMvMmxAz3Qr_1YvQXzUX3qbKDG1ioIjqpZQshp8J1rTzdiZGhOFWhRXEJrIx9za-TedmSz89Kec-cCZ1HEORp9P5EP1OQ4PH-P4t6YtKRJk8dB-z9oxOqnv56HhiVV2DTfh8rUNP7Bb7YqvNSONgZ1aMFhRGc1y1MS5r5LyHOQ7xIuSsqpxQThPr"/></div>
+                        <p class="text-xs tracking-widest text-center uppercase">男裝</p>
+                    </div>
+                    <div class="group cursor-pointer" onclick="navigateTo('list')">
+                        <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container"><img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS3R2KDXFje7hjNIslILgeRBOH8XJM-N-D_b1sx8goF-FUYIDuxmUmcP6P1IU80_yAv7d8_PDXSudnNmbvxZAtQ0KPWI7JrL-ZIRAsbLXwzXSoWQYV9OAYQm0vYf0OyWUaAOFzogjCV1ZUwJk-DvUV0zift7WhthtPx6598pMk6KvxvTPZn3bCo6EoXARsr5X5sRtTPGFFkf2B_4WsGhMbVqg1bIHwHJrwCrcwfuQds88GsbxUaAUb-pnIAWu_mX1Gv8koy0XgMnRd"/></div>
+                        <p class="text-xs tracking-widest text-center uppercase">配件</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- New Arrivals -->
+            <section class="bg-surface-container-low py-section-padding px-margin-mobile">
+                <div class="max-w-screen-xl mx-auto">
+                    <div class="flex flex-col items-center mb-16 text-center"><h3 class="font-headline text-4xl mb-4">新品上市</h3><p class="text-secondary tracking-wide">本季精選系列</p></div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-12">
+                        <div class="group cursor-pointer" onclick="navigateTo('detail')">
+                            <div class="aspect-[4/5] overflow-hidden mb-4 bg-white relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdkgobgVY-amS45tgDw3QQUgjfPV2O2OM0-Nd1362GaWcQ9Ue2k0Sssr-HBG-38NElMozBBrsVMeZG86IgiT5wJJBtEhATtHzoiYMkLhC5gnsrh1YwW1qMXPcaBgXTbpvR9wJpjMr3vKBtIjsaIjqpSA8KYFiMAQQJOgT77qn-Rqlhj2TOj7teHtMcSZ-wJJZVjlI3ZvOUqKqt9hqFCLJr9lwsf_H2QTyz1NL4vFpDIOPNOPiTf4_ctYysiKuLGCfERG7Pd9gbmOta"/><div class="absolute top-2 left-2 bg-primary text-white text-[10px] px-2 py-1">NEW</div></div>
+                            <h4 class="text-primary mb-1">絲滑羊絨大衣</h4><p class="text-xs text-secondary">NT$ 12,800</p>
+                        </div>
+                        <div class="group cursor-pointer" onclick="navigateTo('detail')">
+                            <div class="aspect-[4/5] overflow-hidden mb-4 bg-white"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Jan6bbBajTGfq0jJgI4LRqJteguS7vlIB0f9Tfwk7Iv0698lC-xDrEZtrL3RXK3OcAWlQBYgjFRhE-Kcnf0tCgS8Crq8IOOTspLFnlQ9oSErW56u3hOH3CDkIVPIdpINTBrAF6i13_jgqiQjnI75LqdoM5Onw66aqP7vmgyotXsnzGKiTQEJNpyxcanC3A-S0K7gPNzrrAA4tqH90WCDIeh_yfvr0Pvhewe-9d590cjgOjLGCjRzExQqVNWo3zsq1mhSc7SoJsrF"/></div>
+                            <h4 class="text-primary mb-1">建築感廓形襯衫</h4><p class="text-xs text-secondary">NT$ 4,200</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- LIST PAGE -->
+        <div id="list" class="page">
+            <section class="px-margin-mobile pt-10 pb-6 text-center">
+                <h1 class="font-headline text-5xl text-primary mb-2">所有商品</h1>
+                <p class="text-on-surface-variant">探索永恆經典與秋季新品</p>
+            </section>
+            <nav class="sticky top-16 z-40 bg-surface border-b border-outline-variant/20 flex divide-x divide-outline-variant/20">
+                <button class="flex-1 py-4 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[18px]">tune</span><span class="text-xs uppercase tracking-widest">篩選</span></button>
+                <button class="flex-1 py-4 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[18px]">swap_vert</span><span class="text-xs uppercase tracking-widest">排序</span></button>
+            </nav>
+            <section class="px-margin-mobile py-8">
+                <div class="grid grid-cols-2 gap-x-4 gap-y-10">
+                    <div class="flex flex-col group cursor-pointer" onclick="navigateTo('detail')">
+                        <div class="aspect-[3/4] overflow-hidden bg-surface-container mb-4 relative"><img class="w-full h-full object-cover transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlv42Y0W-LulckhmEjUh0jt7Mq_z160EqGLpVs26VSIu-BfGl7Jj3dBlBom7a227vFExS8GWbzN61114AB8apdPFAUp6e9jHsZmfYf5xDmHwaa7BuzeiiLcULXrOBkdG5P5fF1ueY0npaxbBtj7GNicOAwwiiXIOpx0T0FB5jzxH0GYaXcTxjG7bwo3PWCSTDRsZTW0q9n6HbB3iXZR8FF-lr9rzaPKoIY8AEkCaBHrrOzy6UpTMuyiJCtQ8R2QSK1kcZeNDM0OVAX"/></div>
+                        <h3 class="text-[14px] mb-1">極簡修身羊毛西裝</h3><p class="text-xs text-primary mb-2">NT$ 8,200</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- DETAIL PAGE -->
+        <div id="detail" class="page">
+            <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop pt-10">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter lg:gap-16">
+                    <section class="md:col-span-7 flex flex-col gap-gutter">
+                        <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6kje03AVwGNfWgSeTBs2rQLa4h-HBS_Ns428VlEpJ1pD4BKDmO9zUoWo4jZJFIULkqc6ilH0-fpS9XR5Dk71ueF_Z6JPeAEozrWwE8atJ_wAC9kEBdUeytF45ee7wyO0ZYx8t6yvHRgXmmQel8nNx3m-WR4d2_d4JvkgvyvbUCU_1Y5azrt3lu1QehZWxpWC1okqAynptAOfAOjWAiXPrBUMdoOGR7D3BFyJif7FDmytHrXuOCyD__uteIsrlG_tGjT_aphJvRRMK"/></div>
+                    </section>
+                    <section class="md:col-span-5 flex flex-col">
+                        <p class="text-xs text-outline tracking-[0.2em] mb-4 uppercase">New Collection</p>
+                        <h1 class="font-headline text-4xl mb-2">極簡修身羊毛西裝 - 經典黑</h1>
+                        <p class="text-lg mb-8">NT$ 8,200</p>
+                        <div class="mb-8 text-on-surface-variant text-sm leading-relaxed">頂級義大利羊毛混紡面料，結合傳統裁縫工藝與現代立體剪裁。</div>
+                        <div class="mb-8"><p class="text-xs mb-4 uppercase">Color / 顏色</p><div class="flex gap-4"><div class="w-8 h-8 rounded-full bg-primary ring-offset-2 ring-1 ring-primary"></div><div class="w-8 h-8 rounded-full bg-[#4a4a4a]"></div></div></div>
+                        <div class="mb-8"><p class="text-xs mb-4 uppercase">Size / 尺寸</p><div class="grid grid-cols-4 gap-2"><button class="h-12 border border-outline-variant text-xs">S</button><button class="h-12 border border-primary bg-primary text-white text-xs">M</button><button class="h-12 border border-outline-variant text-xs">L</button><button class="h-12 border border-outline-variant text-xs">XL</button></div></div>
+                        <div class="flex flex-col gap-3 mb-12">
+                            <button class="bg-primary text-white h-14 text-xs tracking-widest uppercase">加入購物車</button>
+                            <button onclick="navigateTo('list')" class="border border-primary h-14 text-xs tracking-widest uppercase">返回商品列表</button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-section-padding flex flex-col items-center gap-gutter px-margin-mobile text-center">
+        <div class="font-headline text-4xl text-primary">ELARA</div>
+        <nav class="flex flex-wrap justify-center gap-6">
+            <a onclick="navigateTo('list')" class="text-xs tracking-widest uppercase text-secondary hover:text-primary cursor-pointer">COLLECTIONS</a>
+            <a class="text-xs tracking-widest uppercase text-secondary hover:text-primary cursor-pointer">OUR STORY</a>
+            <a class="text-xs tracking-widest uppercase text-secondary hover:text-primary cursor-pointer">CONTACT</a>
+        </nav>
+        <p class="text-[10px] text-on-surface-variant mt-10 tracking-widest">© 2024 ELARA HAUTE COUTURE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
